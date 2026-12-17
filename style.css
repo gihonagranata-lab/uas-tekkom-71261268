@@ -1,0 +1,33 @@
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #1f3a5f   
+}
+
+h3 {
+    font-family:Arial, Helvetica, sans-serif, Courier, monospace
+}
+
+section {
+    flex: 1 1 200px;
+    width: 670px;             
+    padding: 20px;            
+    border: 1px solid gray;   
+    margin: 16px 0;             
+    background-color: white;
+}
+
+body {
+        font-size: 15px;       
+        line-height: 1.6;         
+        max-width: auto;          
+        margin: 0 auto;       
+        padding: 120px;
+}
+
+a {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100px;        
+    padding: 10px;              
+    margin: 16px 0;            
+    background-color: #1f3a5f;
+    }
